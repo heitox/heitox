@@ -25,19 +25,19 @@
 
 ```yaml
 identidade:
-  nome: "Seu Nome"
-  alias: "@seu-usuario"
+  nome: "Heitor"
+  alias: "@heito.x"
   localizacao: "Brasil 🇧🇷"
-  ocupacao: "Full-Stack Developer / AI Enthusiast"
+  ocupacao: "Tec. Desenvolvimento de Sistemas / Procurando o Primeiro Estagio"
 
 sistema:
-  linguagens_favoritas: ["JavaScript", "Python", "TypeScript"]
-  interesses: ["Inteligência Artificial", "Web Dev", "Automação", "Cybersecurity"]
-  filosofia: "Código limpo é código que fala por si só."
+  linguagens_favoritas: ["JavaScript", "Python", "Java"]
+  interesses: ["Inteligência Artificial", "Automação", "Engenheiro de Software]
+  filosofia: "Vida organizada = Código organizado."
 
 diretiva_atual:
-  missao: "Construir sistemas inteligentes e experiências únicas"
-  aprendendo: ["LLMs", "Cloud Architecture", "Rust"]
+  missao: "Fazer sempre o melhor que no que faço"
+  aprendendo: ["Next.js", "Java Script", "SQL"]
 ```
 
 <br clear="right"/>

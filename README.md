@@ -19,7 +19,7 @@
 <br/>
 
 <!-- ============ SOBRE MIM ============ -->
-## `//` SOBRE_MIM
+##  SOBRE MIM
 
 <img align="right" width="330" src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.gif" />
 
@@ -45,43 +45,43 @@ diretiva_atual:
 ---
 
 <!-- ============ TECH STACK ============ -->
-## `//` TECH_STACK.exe
+## TECH STACK
 
 <div align="center">
 
 ### ⚡ Linguagens
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,go,rust,php&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,python,php&theme=dark" />
 
 ### 🧠 Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,tailwind,html,css,vite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nextjs,html,css&theme=dark" />
 
 ### 🛠️ Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,postgres,mongodb,redis,graphql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,mongodb&theme=dark" />
 
 ### ☁️ DevOps & Cloud
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,githubactions,linux,nginx&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,azure,linux&theme=dark" />
 
 </div>
 
 ---
 
 <!-- ============ FERRAMENTAS ============ -->
-## `//` FERRAMENTAS_UTILIZADAS
+## FERRAMENTAS UTILIZADAS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel,notion,vim&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,notion&theme=dark" />
 
 </div>
 
 ---
 
 <!-- ============ PROJETOS EM CARDS ============ -->
-## `//` PROJETOS_EM_DESTAQUE
+## PROJETOS EM DESTAQUE
 
 <div align="center">
 
-<a href="https://github.com/seu-usuario/projeto-1">
+<a href="https://github.com/heitox/Chamaodev">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=seu-usuario&repo=projeto-1&theme=radical&border_color=00fff2&bg_color=0d1117&title_color=00fff2&text_color=c9d1d9&icon_color=ff00c8" width="47%" />
 </a>
 <a href="https://github.com/seu-usuario/projeto-2">
